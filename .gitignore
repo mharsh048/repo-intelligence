@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.*
+
+# Database
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Vite
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Uploads
+uploads/
+
+# Logs
+*.log
+
+# Docker
+*.pid
+
+# Qdrant
+qdrant_storage/
+
+# Ollama models (if stored locally)
+models/
+
+# Build
+build/
